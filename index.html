@@ -1,0 +1,632 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bootstrap demo</title>
+  <link rel="stylesheet" href="./home.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+    integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
+</head>
+<style>
+.img1{
+    background-image: url(./Assest/tree.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding-top:350px ;
+    padding-bottom:350px ;
+}
+.name{
+    font-family:serif;
+    font-size: 50px !important;
+    color: white;
+}
+#pic1{
+    height: 120vh;
+}
+#pic2{
+    height: 120vh;
+}
+#pic3{
+    height: 120vh;
+}
+.party{
+    
+    width: 45vw;
+}
+.intro{
+    display: flex;
+    height: 160vh;
+}
+.text {
+  font-size: clamp(14px, 2vw, 24px);
+}
+.Qualification{
+    background-color:bisque;
+    display: flex;
+}
+.school{
+    width: 45vw;
+}
+.first{
+    font-size: 60px;
+}
+.heading {
+    font-size: clamp(20px, 3vw, 32px);
+    font-weight: bold;
+    margin-bottom: 10px;
+  }
+.f-para{
+    font-size: 23px;
+}
+.third{
+    background-color: darkgray;
+}
+.h1{
+    font-size: 100px !important;
+    margin-bottom: 0px !important;
+    height: 140px;
+}
+.h{
+    font-size: 60px !important;
+}
+.card-container1{
+    display: flex;
+    justify-content: space-evenly;
+}
+.color{
+    position: relative;
+    bottom: 7px;
+    background-color: white !important;
+    /* margin-bottom: 20px; */
+    
+}
+/* *{overflow: hidden;} */
+.card-1{
+    width: 35% !important;
+    border-top-left-radius: 15px !important;
+    border-top-right-radius: 15px !important;
+    background-color:aliceblue !important;
+}
+.head {
+    font-size: clamp(44px, 10vw, 62px); 
+    font-weight: bold;
+    /* margin-bottom: 15px; */
+  }
+
+.microsoft{
+    border-top-left-radius: 15px !important;
+    border-top-right-radius: 15px !important;
+}
+.card-title{
+    font-size: 40px;
+}
+
+.card-3{
+    width: 40% !important;
+    border-top-left-radius: 15px !important;
+    border-top-right-radius: 15px !important;
+    background-color:aliceblue !important;
+}
+.whole{
+    display: flex;
+    justify-content:center;
+}
+
+ .skill {
+    font-size: clamp(24px, 8vw, 84px); 
+    font-weight: bold;
+    padding: 15px;
+    /* margin-bottom: 20px; */
+  }
+.image2{
+    width: 100% !important;
+}
+.introo{
+    height: 250vh;
+}
+.introo2{
+    height: 270vh;
+}
+.flex{
+    display: flex;
+    justify-content: center;
+}
+.h3{
+    font-size: 70px !important;
+}
+body {
+  overflow-x: hidden;
+}
+</style>
+
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">Ebad Khalid</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          
+          <li class="nav-item">
+            <a class="nav-link text-white" href="#introduction">Introuduction</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-white" href="#Qualified">qualifications</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-white" href="#skills">Skills</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-white" href="#hobbies">Hobbies</a>
+          </li>
+
+        </ul>
+        <form class="d-flex ">
+          <button class="btn text-bg-light btn-outline-success" type="submit"><i class="fa-solid fa-user fa-bounce" style="color: #74C0FC;"></i> Discord</button>
+        </form>
+      </div>
+    </div>
+  </nav>
+  <div class="card text-bg-dark">
+    <img src="./Assest/tree.jpg" class="card-img" alt="...">
+    <div class="card-img-overlay align-content-center ">
+      <h1 class="card-title text-center head">Hello, My name is Ebad</h1>
+
+
+    </div>
+  </div>
+
+  <div class="card container bg-dark mb-0 text-white w-100" id="introduction" style="max-width: 100%;">
+    <div class="row g-0">
+
+      <div class="col-md-8">
+        <div class="card-body ">
+          <h5 class="card-title heading">My Introuduction</h5>
+          <p class="card-text text">Hello! My name is Ebad. I am 14 years old and currently studying in class 9. I am a
+            hardworking and curious
+            student who always enjoys learning new things. Education is very important to me because it builds the path
+            toward my future goals.
+
+            Along with my school studies, I am also learning at Aptech, where I gain extra knowledge about computers and
+            technology. This helps me improve my skills and prepares me for my future career. I have a great interest in
+            the
+            digital world and enjoy exploring new technologies.
+
+            My favorite subject is Science because it teaches me about the world around us and inspires me to think
+            logically and creatively. Science also increases my curiosity and motivates me to discover how things work.
+
+            My hobby is drawing, which allows me to express my creativity and imagination. It also helps me relax and
+            refresh my mind after studies.
+
+            In the future, my biggest dream is to become a Software Engineer. </p>
+        </div>
+      </div>
+      <div class="col-md-4 " data-aos="flip-left">
+        <img src="./Assest/me3.png" class="img-fluid rounded-start mt-4  h-750 " alt="...">
+      </div>
+    </div>
+  </div>
+
+
+  </section>
+
+
+
+  <div class="card container text-bg-secondary " id="Qualified" style="max-width: 100%;">
+    <div class="row g-0">
+      <div class="col-md-4" data-aos="flip-right">
+        <img src="./Assest/ChatGPT Image Aug 23, 2025, 10_44_47 PM.png" class="img-fluid rounded-start" alt="...">
+      </div>
+      <div class="col-md-8">
+        <div class="card-body">
+          <h5 class="card-title heading">Qualification</h5>
+          <p class="card-text text ">I am 14 years old and currently studying in Class 9, where I am focusing on
+            developing a strong academic
+            foundation in subjects such as mathematics, science, English, and social studies. Education has always been
+            very
+            important to me, and I try to give my best in every subject so that I can achieve excellent results. Along
+            with
+            my
+            school education, I am also pursuing a professional course at Aptech, which is providing me with valuable
+            knowledge about computers, technology, and modern digital skills. At Aptech, I am learning the basics of
+            programming, software applications, and the use of different computer tools that are highly useful in
+            today’s
+            world.
+
+            Balancing my school studies with Aptech has taught me how to manage my time effectively and stay organized.
+            It
+            has
+            also helped me develop discipline, focus, and determination to achieve my goals. By gaining knowledge in
+            both
+            academics and technology at such a young age, I believe I am preparing myself for future challenges and
+            opportunities. These qualifications not only give me confidence but also motivate me to keep learning new
+            things
+            and improving myself every day.
+
+          </p>
+
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <h1 class="text-center text-white  bg-dark skill mb-auto" id="skills">About My Skills</h1>
+
+
+  <section class="bg-secondary ">
+    <h1 class="text-center head ">Ms Office (Microsoft)</h1>
+    <div class="container my-5 mb-0">
+      <div class="row row-cols-1 row-cols-md-3 g-4  mb-0">
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-duration="1000">
+          <div class="card h-100">
+            <img src="./Assest/word.png" class="card-img-top" alt="...">
+            <div class="card-body ">
+              <h5 class="card-title heading">Ms Word</h5>
+              <p class="card-text text">I began with the basics of Microsoft Word and gradually learned advanced
+                features such as formatting, tables, and SmartArt. Today, I can create professional.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-duration="2000">
+          <div class="card h-100">
+            <img src="./Assest/excel.png" class="card-img-top" alt="...">
+            <div class="card-body">
+              <h5 class="card-title heading">Ms Excel</h5>
+              <p class="card-text text">Starting with simple formulas, I explored functions, charts, and tables in
+                Excel. Over time, I developed the ability to organize data, perform analysis,.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-duration="3000">
+          <div class="card h-100">
+            <img src="./Assest/power point.png" class="card-img-top" alt="...">
+            <div class="card-body">
+              <h5 class="card-title heading">Ms Power point</h5>
+              <p class="card-text text">With PowerPoint, I learned how to design engaging slides using layouts,
+                transitions, and animations. This skill allows me to create impactful presentations that are
+                professional.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4" data-aos="zoom-in-down" data-aos-duration="3000">
+          <div class="card h-100">
+            <img src="./Assest/outlook.png" class="card-img-top" alt="...">
+            <div class="card-body">
+              <h5 class="card-title heading">Ms Outlook</h5>
+              <p class="card-text text">Outlook helped me improve communication and time management. I practiced sending
+                professional emails, organizing schedules.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 " data-aos="zoom-in-up" data-aos-duration="3000">
+          <div class="card h-100">
+            <img src="./Assest/access.png" class="card-img-top" alt="...">
+            <div class="card-body">
+              <h5 class="card-title heading">Ms Access</h5>
+              <p class="card-text text">Through Microsoft Access, I explored how to build and manage databases. I
+                learned to create tables, queries, and reports.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100 " data-aos="zoom-in-right" data-aos-duration="3000">
+            <img src="./Assest/publisher.png" class="card-img-top" alt="...">
+            <div class="card-body">
+              <h5 class="card-title heading">Ms Publisher</h5>
+              <p class="card-text text">With Publisher, I gained experience in creating visually attractive materials
+                such as brochures, flyers, and newsletters. </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  
+
+ <section class="container my-4">
+  <h1 class="text-center head mb-4">Frontend Developer</h1>
+
+  <div class="row g-4">
+    <!-- HTML Card -->
+    <div class="col-12 col-lg-6">
+      <div class="card h-100 text-bg-dark">
+        <div class="row g-0">
+          <div class="col-12 col-md-8">
+            <div class="card-body p-3">
+              <h5 class="card-title">About Html</h5>
+              <p class="card-text">
+                I started my HTML journey by learning the basics of creating simple web pages with headings and paragraphs. As I practiced more, I added links, images, and lists to make my pages interactive and meaningful. Over time, I understood how to structure content properly using divs and semantic tags.
+              </p>
+            </div>
+          </div>
+          <div class="col-12 col-md-4 d-flex align-items-center">
+            <img src="./Assest/ChatGPT Image Aug 24, 2025, 05_16_26 PM.png" class="img-fluid rounded-start" alt="...">
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CSS Card -->
+    <div class="col-12 col-lg-6">
+      <div class="card h-100 text-bg-dark">
+        <div class="row g-0">
+          <div class="col-12 col-md-8">
+            <div class="card-body p-3">
+              <h5 class="card-title">About CSS</h5>
+              <p class="card-text">
+                I started my CSS journey by learning how to style basic HTML elements with colors, fonts, and backgrounds. As I explored further, I practiced using margins, padding, and borders to improve the look of my pages. Later, I learned about positioning, flexbox, and grid to create better layouts.
+              </p>
+            </div>
+          </div>
+          <div class="col-12 col-md-4 d-flex align-items-center">
+            <img src="./Assest/ChatGPT Image Aug 24, 2025, 05_16_30 PM.png" class="img-fluid rounded-start" alt="...">
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- JavaScript Card -->
+    <div class="col-12 col-lg-6">
+      <div class="card h-100 text-bg-dark">
+        <div class="row g-0">
+          <div class="col-12 col-md-8">
+            <div class="card-body p-3">
+              <h5 class="card-title">About JavaScript</h5>
+              <p class="card-text">
+                I started my JavaScript journey by learning how to add simple alerts and messages to web pages. Then I explored variables, functions, and loops to make my code more powerful. Over time, I learned how to use events to respond to user actions like clicks and typing.
+              </p>
+            </div>
+          </div>
+          <div class="col-12 col-md-4 d-flex align-items-center">
+            <img src="./Assest/ChatGPT Image Aug 24, 2025, 06_32_04 PM.png" class="img-fluid rounded-start" alt="...">
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-lg-6">
+      <div class="card h-100 text-bg-dark">
+        <div class="row g-0">
+          <div class="col-12 col-md-8">
+            <div class="card-body p-3">
+              <h5 class="card-title">About Bootstrap</h5>
+              <p class="card-text">
+                I started my Bootstrap journey by learning how its pre-built classes can quickly style web pages. At first, I used its grid system to create responsive layouts that work on all devices. Then I explored components like buttons, navbars, and cards to save time in designing.
+              </p>
+            </div>
+          </div>
+          <div class="col-12 col-md-4 d-flex align-items-center">
+            <img src="./Assest/ChatGPT Image Aug 24, 2025, 06_30_42 PM.png" class="img-fluid rounded-start" alt="...">
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+    <h1 class="text-center pb-3  bg-warning text-white head" id="hobbies">My Hobbies And Specialities</h1>
+    <section class="container my-5">
+  <div class="row justify-content-center">
+    <div class="col-12 col-md-10 col-lg-8">
+      <div class="card border border-dark shadow-sm">
+        <div class="row g-0">
+          <div class="col-12 col-md-4">
+            <img src="./Assest/ChatGPT Image Aug 25, 2025, 09_56_17 PM.png" 
+                 class="img-fluid rounded-start w-100 h-100 object-fit-cover" 
+                 alt="Sketching">
+          </div>
+          <div class="col-12 col-md-8" data-aos="zoom-in">
+            <div class="card-body bg-black text-white h-100 d-flex flex-column justify-content-center">
+              <h5 class="card-title heading">
+                Sketching
+                <hr class="border-light">
+              </h5>
+              <p class="card-text">
+                My sketching journey has been a continuous process of learning, exploration,
+                and creative expression. I began with basic outlines and gradually developed my
+                skills through consistent practice and observation. Over time, I learned to focus
+                on details, proportions, and shading techniques, which helped me bring depth and
+                realism into my work. Sketching has not only enhanced my artistic abilities but
+                also strengthened my patience, concentration, and sense of creativity.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+    <section class="mt-5 bg-dark-subtle">
+
+      <h1 class="text-center  pt-4 pb-4 head">Explore My Sketches Collection</h1>
+      <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img src="./Assest/ChatGPT Image Aug 25, 2025, 10_46_36 PM.png" class="d-block w-100" alt="...">
+          </div>
+          
+          <div class="carousel-item">
+            <img src="./Assest/ChatGPT Image Aug 25, 2025, 10_53_01 PM.png" class="d-block w-100" alt="...">
+          </div>
+          <div class="carousel-item">
+            <img src="./Assest/ChatGPT Image Aug 25, 2025, 10_19_46 PM.png" class="d-block w-100" alt="...">
+          </div>
+          <div class="carousel-item">
+            <img src="./Assest/ChatGPT Image Aug 25, 2025, 10_42_15 PM.png" class="d-block w-100" alt="...">
+          </div>
+
+        </div>
+
+
+
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying"
+          data-bs-slide="prev">
+          <span class="carousel-control-prev-icon bg-info " aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying"
+          data-bs-slide="next">
+          <span class="carousel-control-next-icon bg-info" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+      </div>
+    </section>
+   <section class="container my-5">
+  <div class="row justify-content-center">
+    <div class="col-12 col-md-10 col-lg-8">
+      <div class="card border border-dark shadow-sm">
+        <div class="row g-0">
+          <div class="col-12 col-md-4">
+            <img src="./Assest/ChatGPT Image Aug 25, 2025, 11_05_21 PM.png" 
+                 class="img-fluid rounded-start w-100 h-100 object-fit-cover" 
+                 alt="Painting">
+          </div>
+          <div class="col-12 col-md-8" data-aos="zoom-in-up">
+            <div class="card-body bg-black text-white h-100 d-flex flex-column justify-content-center">
+              <h5 class="card-title heading" 
+                  style="font-size: clamp(1.2rem, 2vw, 2rem);">
+                Painting
+                <hr class="border-light">
+              </h5>
+              <p class="card-text"
+                 style="font-size: clamp(0.9rem, 1.2vw, 1.1rem); line-height: 1.6;">
+                Watercolor painting is a creative journey defined by fluidity, patience, and expression. 
+                In its early stages, the medium may seem unpredictable, as water and pigment move freely 
+                across the paper. Yet, this very spontaneity is what makes watercolor unique. Over time, 
+                the artist learns to embrace the flow, guiding it rather than controlling it, and allowing 
+                each brushstroke to reveal a sense of depth and story. What begins as an exploration of 
+                technique gradually evolves into a dialogue between the artist.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+    <section class="mt-5 bg-primary-subtle">
+      <h1 class="text-center   pt-4 pb-4 head">Explore My Painting Collection</h1>
+
+      <div id="carouselExampleRide" class="carousel slide" data-bs-ride="true">
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img src="./Assest/ChatGPT Image Aug 25, 2025, 11_00_08 PM.png" class="d-block w-100" alt="...">
+          </div>
+          <div class="carousel-item">
+            <img src="./Assest/ChatGPT Image Aug 25, 2025, 11_23_20 PM.png" class="d-block w-100" alt="...">
+          </div>
+          <div class="carousel-item">
+            <img src="./Assest/ChatGPT Image Aug 25, 2025, 11_52_06 PM.png" class="d-block w-100" alt="...">
+          </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleRide" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleRide" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+      </div>
+
+    </section>
+    <section class="container my-5">
+  <div class="row justify-content-center">
+    <div class="col-12 col-md-10 col-lg-8">
+      <div class="card border border-dark shadow-sm">
+        <div class="row g-0">
+          <div class="col-12 col-md-4">
+            <img src="./Assest/gemini-2.5-flash-image-preview_Give_me_a_single_col.png"
+                 class="img-fluid rounded-start w-100 h-100 object-fit-cover" 
+                 alt="Paper Origami">
+          </div>
+          <div class="col-12 col-md-8 d-flex">
+            <div class="card-body bg-black text-white d-flex flex-column justify-content-center">
+              <h5 class="card-title heading"
+                  style="font-size: clamp(1.2rem, 2vw, 2rem);">
+                Paper Origami
+                <hr class="border-light">
+              </h5>
+              <p class="card-text"
+                 style="font-size: clamp(0.9rem, 1.2vw, 1.1rem); line-height: 1.6;">
+                My journey with paper origami has been both creative and inspiring. 
+                I was first introduced to origami through simple folds such as paper 
+                boats and airplanes, which sparked my curiosity about how a plain 
+                sheet of paper could be transformed into something meaningful. As I 
+                explored further, I began practicing more advanced designs like cranes, 
+                flowers, and decorative boxes. In the beginning, I faced challenges in 
+                following complex folding instructions and maintaining precision, but 
+                with patience and consistent practice, I gradually improved my skills.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+    <section class="mt-5 bg-primary-subtle">
+      <h1 class="text-center   pt-4 pb-4 head">Explore My origami Collection</h1>
+
+      <div id="carouselExampleInterval" class="carousel slide pb-0" data-bs-ride="carousel">
+        <div class="carousel-inner">
+          <div class="carousel-item active" data-bs-interval="10000">
+            <img src="./Assest/gemini-2.5-flash-image-preview_give_me_colorful_pap.png" class="d-block w-100" alt="...">
+          </div>
+          <div class="carousel-item" data-bs-interval="2000">
+            <img src="./Assest/gemini-2.5-flash-image-preview_Give_me_a_colorful_p (1).png" class="d-block w-100"
+              alt="...">
+          </div>
+          <div class="carousel-item">
+            <img src="./Assest/gemini-2.5-flash-image-preview_Give_me_a_colorful_p.png" class="d-block w-100" alt="...">
+          </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleInterval"
+          data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleInterval"
+          data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+      </div>
+
+    </section>
+    <div class="card text-bg-dark mb-0">
+      <img src="./Assest/backgroun image.png" class="card-img " alt="...">
+
+    </div>
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+      crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script>
+      AOS.init();
+
+    </script>
+
+
+</body>
+
+</html>
